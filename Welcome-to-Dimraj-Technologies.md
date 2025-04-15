@@ -28,3 +28,5 @@ We innovate with purpose. We build with passion.
 ---
 
 📬 Contact: [dimrajtechnologies@gmail.com](mailto:dimrajtechnologies@gmail.com)
+💼 Linkedin: https://www.linkedin.com/in/mukul-goyl/
+              http://linkedin.com/company/dimrajtechnologies
