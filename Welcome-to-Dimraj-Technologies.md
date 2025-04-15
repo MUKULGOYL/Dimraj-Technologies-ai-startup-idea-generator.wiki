@@ -12,11 +12,11 @@ Dimraj Technologies is a global software development and data science company wi
 
 ### 1. AI Startup Idea Generator
 An interactive Python + Flask web app that helps you generate startup ideas using AI prompts.
-🔗 [View Project](https://github.com/mukul-goyl/ai-startup-idea-generator)
+🔗 [View Project](https://github.com/mukulgoyl/ai-startup-idea-generator)
 
 ### 2. AI Resume Analyzer
 A Streamlit application to evaluate resumes using sentiment and entity extraction.
-🔗 [View Project](https://github.com/mukul-goyl/ai-resume-analyzer)
+🔗 [View Project](https://github.com/mukulgoyl/ai-resume-analyzer)
 
 ---
 
